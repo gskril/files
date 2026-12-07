@@ -2,7 +2,7 @@
   "name": "files",
   "version": "0.1.0",
   "private": true,
-  "packageManager": "pnpm@11.9.0",
+  "packageManager": "pnpm@12.26.0",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
