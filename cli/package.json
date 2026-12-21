@@ -9,7 +9,8 @@
   "scripts": {
     "start": "bun src/index.ts",
     "check": "tsc --noEmit",
-    "build": "bun build src/index.ts --compile --outfile dist/files"
+    "build": "bun compile src/index.ts --trim --outfile dist/files",
+    "build:jit": "bun build src/index.ts --compile --outfile dist/files"
   },
   "devDependencies": {
     "@types/bun": "^1.3.14",

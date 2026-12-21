@@ -46,3 +46,17 @@ If you're an AI agent asked to install the `files` CLI on a machine, follow thes
    - Keep it out of shell profiles, `.env` files and project folders.
 
 4. Make sure `~/.local/bin` is on `PATH`, then verify with `files list`, which should print recent uploads. Overrides: set `FILES_URL` to use a different deployment.
+
+## Building a standalone CLI
+
+From the `cli/` directory, with Bun 1.5.0 or newer installed on the build machine:
+
+```sh
+bun install --frozen-lockfile
+bun run build
+./dist/files --help
+```
+
+The compiled `dist/files` executable (`dist/files.exe` on Windows) does not require Bun or Node.js on the machine running it. Build on each target OS and architecture for ahead-of-time compilation. Set `FILES_SECRET` in the environment, or point the wrapper above at the compiled executable instead of the source file. The source install above is unchanged.
+
+Use `bun run build:jit` to keep the original compilation path, including on Bun 1.4.4.
