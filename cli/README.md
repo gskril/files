@@ -23,7 +23,7 @@ export FILES_URL="https://files.gregskril.com" # optional, this is the default
 files video.mp4                 # upload, prints the share link
 files a.png b.pdf -t "Receipts" # upload several files with a title
 files video.mp4 | pbcopy        # copy the link to your clipboard
-files list                      # list uploaded files, newest first
+files list                      # list uploaded files, newest last
 ```
 
 During development you can skip the build and run `bun src/index.ts <args>`.

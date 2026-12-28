@@ -85,7 +85,7 @@ async function list() {
   if (!res.ok) failRequest('List failed', res)
 
   const { objects } = (await res.json()) as ListResponse
-  objects.sort((a, b) => b.uploaded.localeCompare(a.uploaded))
+  objects.sort((a, b) => a.uploaded.localeCompare(b.uploaded))
 
   for (const obj of objects) {
     const name = obj.customMetadata?.title || obj.customMetadata?.filename
